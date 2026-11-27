@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Faizan Ahmed
 
-<!--
-**faizan-thisworld/faizan-thisworld** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack developer in Hyderabad with 3+ years of experience building web applications with Laravel, PHP, JavaScript, and MySQL.
 
-Here are some ideas to get you started:
+## What I'm working on
+- **[Page builder name]**: a reusable visual page builder package for Laravel
+- **[Deploy tool name]**: a Bash deployment tool for Laravel sites, with automatic rollback
+- A multi-author blogging platform and a website management app (in progress)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech I use
+**Professionally:** JavaScript, HTML, CSS, PHP, Mailchimp API, SendGrid
+**In personal projects:** Laravel, Livewire, Alpine.js, Tailwind CSS, MySQL, React, Python, Node.js
+**Tools:** Git, Linux, Apache, Bash
+
+## Connect
+- LinkedIn: https://www.linkedin.com/in/faizan-ahmed-/
+- Email: faizan.thisworld@gmail.com
