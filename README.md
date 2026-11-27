@@ -3,8 +3,8 @@
 Full-stack developer in Hyderabad with 3+ years of experience building web applications with Laravel, PHP, JavaScript, and MySQL.
 
 ## What I'm working on
-- **[Page builder name]**: a reusable visual page builder package for Laravel
-- **[Deploy tool name]**: a Bash deployment tool for Laravel sites, with automatic rollback
+- **Tarh**: a reusable visual page builder package for Laravel
+- **Jarviz**: a Bash deployment tool for Laravel sites, with automatic rollback
 - A multi-author blogging platform and a website management app (in progress)
 
 ## Tech I use
