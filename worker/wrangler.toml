@@ -1,0 +1,19 @@
+name = "resume-api"
+main = "src/index.js"
+compatibility_date = "2025-06-01"
+
+# Workers AI binding: no API key needed
+[ai]
+binding = "AI"
+
+[vars]
+# Comma-separated list of sites allowed to call this API (CORS)
+ALLOWED_ORIGIN = "https://faizan-thisworld.github.io,http://localhost:5173"
+# Any model from the Workers AI catalog that is available on the Free plan
+AI_MODEL = "@cf/google/gemma-4-26b-a4b-it"
+
+# Optional: store contact messages. Run `npx wrangler kv namespace create CONTACT_KV`
+# then paste the id here and uncomment.
+# [[kv_namespaces]]
+# binding = "CONTACT_KV"
+# id = "PASTE_ID_HERE"
